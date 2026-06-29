@@ -8,6 +8,9 @@
 # 4
 # ```
 
+# convert array to a set for O(1) lookups.
+# turn array into a set; Use the set for fast lookups.
+
 from typing import List
 
 
